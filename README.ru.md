@@ -24,6 +24,6 @@ brew update
 brew upgrade --cask pnfoundry/tap/pn-droidsim-manager
 ```
 
-Для удаления установленного через Homebrew приложения выполните `brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. Рецепт не удаляет данные пользователя и инструменты Android. После удаления отключить репозиторий можно командой `brew untap pnfoundry/tap`.
+Для удаления установленного через Homebrew приложения выполните `HOMEBREW_NO_AUTOREMOVE=1 brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. Рецепт не удаляет данные пользователя и инструменты Android. После удаления отключить репозиторий можно командой `brew untap pnfoundry/tap`.
 
 Для закрытого теста один небольшой образ хранится в Git. Так для скачивания не требуется повторная авторизация. История бинарных файлов входит в клон. Перед добавлением новых версий или открытием доступа стоит пересмотреть хранение образов.

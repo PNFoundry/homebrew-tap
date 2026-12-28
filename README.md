@@ -24,6 +24,6 @@ brew update
 brew upgrade --cask pnfoundry/tap/pn-droidsim-manager
 ```
 
-To remove the Homebrew installation, run `brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. This cask has no cleanup rules for user data or Android tools. To disconnect the repository afterwards, run `brew untap pnfoundry/tap`.
+To remove the Homebrew installation, run `HOMEBREW_NO_AUTOREMOVE=1 brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. This cask has no cleanup rules for user data or Android tools. To disconnect the repository afterwards, run `brew untap pnfoundry/tap`.
 
 The private pilot stores one small image in Git to avoid a second download credential. Git clones include binary history. Revisit asset hosting before adding more releases or opening access.
