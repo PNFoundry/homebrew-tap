@@ -8,7 +8,7 @@ cask "pn-droidsim-manager" do
   homepage "https://github.com/PNFoundry/homebrew-tap"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "PN DroidSim Manager.app"
 end
