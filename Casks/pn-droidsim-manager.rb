@@ -1,6 +1,6 @@
 cask "pn-droidsim-manager" do
   version "0.5.13"
-  sha256 "28897a30f43935ec7dbe7c0648b32ca669bf029ba263763c6db8dbf71667d057"
+  sha256 "ae21e8ea96fb300ae1e9556f61273d24a83c46b61e62be74caf3f5585545cc0d"
 
   url "https://github.com/PNFoundry/DroidSimManager/releases/download/v#{version}-beta.1/PN-DroidSim-#{version}-arm64.dmg"
   name "PN DroidSim Manager"
