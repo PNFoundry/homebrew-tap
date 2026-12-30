@@ -2,3 +2,5 @@
 *.app/
 *.log
 .env*
+
+/artifacts/

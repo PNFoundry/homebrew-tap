@@ -1,29 +1,21 @@
-# Homebrew Tap PNFoundry
+# PN Foundry Homebrew Tap
 
-[English](README.md)
+[English](README.md) · [DroidSim Manager](https://github.com/PNFoundry/DroidSimManager) · [Релизы](https://github.com/PNFoundry/DroidSimManager/releases)
 
-Закрытая проверка PN DroidSim Manager 0.5.9 для Apple Silicon и macOS 14 или новее. В репозитории лежат DMG и его SHA-256. Доступ к исходникам менеджера не требуется. Любой участник с правом чтения может скачать и сохранить установщик.
-
-## Установка
-
-1. При необходимости установите [Homebrew](https://brew.sh/). Примите приглашение GitHub и настройте вход в GitHub через Git по HTTPS. На нужном Mac выполните `git ls-remote https://github.com/PNFoundry/homebrew-tap.git HEAD`. При наличии доступа появится идентификатор коммита.
-2. Ознакомьтесь с [рецептом](Casks/pn-droidsim-manager.rb). Закройте менеджер. Если приложение уже есть в «Программах», сохраните текущую установку до решения о переходе. Не используйте принудительную замену.
-3. Выполните команды в Терминале. Если Tap уже подключён, пропустите первую строку.
+[Пакет](Casks/pn-droidsim-manager.rb) скачивает DMG беты 0.5.13 из GitHub Releases и сверяет SHA-256. Нужны Apple Silicon, macOS 14+ и [Homebrew](https://brew.sh/). Установка станет доступна после публикации релиза. Закройте менеджер. Если вы установили его вручную, сохраните резервную копию и переместите старое приложение из «Программ» перед установкой.
 
 ```sh
-brew tap pnfoundry/tap https://github.com/PNFoundry/homebrew-tap.git
+brew tap pnfoundry/tap
 brew install --cask pnfoundry/tap/pn-droidsim-manager
 ```
 
-Откройте менеджер из «Программ». У беты локальная подпись без нотарификации Apple. Установка через Homebrew не гарантирует разрешение Gatekeeper. Для доверенной копии следуйте [инструкции Apple](https://support.apple.com/ru-ru/102445). При предупреждении о повреждении или вредоносном ПО остановитесь. Инструменты Android устанавливаются отдельно в «Компонентах». Используйте только доверенные тестовые APK. Изоляции полноценной ВМ нет.
+Откройте менеджер из «Программ». У беты локальная подпись без нотарификации Apple. См. [первый запуск](https://github.com/PNFoundry/DroidSimManager/blob/main/docs/ru/FAQ.md). Инструменты Android устанавливаются отдельно. Используйте только доверенные APK. Полноценной изоляции ВМ нет.
 
-## Обслуживание
+## Обновление и удаление
 
 ```sh
 brew update
 brew upgrade --cask pnfoundry/tap/pn-droidsim-manager
 ```
 
-Для удаления установленного через Homebrew приложения выполните `HOMEBREW_NO_AUTOREMOVE=1 brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. Рецепт не удаляет данные пользователя и инструменты Android. После удаления отключить репозиторий можно командой `brew untap pnfoundry/tap`.
-
-Для закрытого теста один небольшой образ хранится в Git. Так для скачивания не требуется повторная авторизация. История бинарных файлов входит в клон. Перед добавлением новых версий или открытием доступа стоит пересмотреть хранение образов.
+Для удаления выполните `HOMEBREW_NO_AUTOREMOVE=1 brew uninstall --cask pnfoundry/tap/pn-droidsim-manager`. Данные и инструменты Android сохранятся. Для дополнительной очистки до удаления откройте «Компоненты → Обслуживание → Управление данными». Отключить репозиторий можно командой `brew untap pnfoundry/tap`.
